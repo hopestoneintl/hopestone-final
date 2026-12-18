@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration — hopestone International</title>
+<meta name="description" content="Register with hopestone International to start your study abroad journey.">
+<meta name="theme-color" content="#F9F8F4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="images/android-chrome-192x192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/android-chrome-512x512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+<link rel="manifest" href="images/site.webmanifest"><link rel="stylesheet" href="hope.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="nav-wrap container">
+    <a class="brand" href="index.html" aria-label="hopestone International — home">
+      <img class="brand-mark" src="images/hopestone-logo.png" alt="hopestone International">
+    </a>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="index.html#about">About Us</a></li>
+        <li class="has-dropdown">
+          <button class="nav-link dropdown-toggle" aria-expanded="false" aria-controls="dest-menu">
+            Study Destinations
+            <svg viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+          <ul class="dropdown" id="dest-menu">
+            <li><a href="hope-uk.html">United Kingdom <span class="pill">Featured</span></a></li>
+            <li><a href="hope-usa.html">United States</a></li>
+            <li><a href="hope-australia.html">Australia</a></li>
+            <li><a href="hope-canada.html">Canada</a></li>
+            <li><a href="hope-newzealand.html">New Zealand</a></li>
+            <li><a href="hope-japan.html">Japan</a></li>
+            <li><a href="hope-southkorea.html">South Korea</a></li>
+            <li><a href="hope-europe.html">Europe</a></li>
+          </ul>
+        </li>
+        <li><a class="nav-link" href="index.html#ielts-pte">IELTS & PTE</a></li>
+        <li><a class="nav-link" href="index.html#services">Our Services</a></li>
+        <li><a class="nav-link" href="index.html#contact">Contact Us</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="register.html">send an enquiry</a>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="register-page">
+    <div class="container">
+
+      <div class="reg-head">
+        <p class="eyebrow">Student Registration</p>
+        <h1 class="h-section">Start your study abroad journey.</h1>
+        <p>Three short steps. A counsellor will contact you within 24 hours.</p>
+      </div>
+
+      <form class="register-form-container" id="registration-form" novalidate>
+        <input type="hidden" name="formType" value="registration">
+        <input type="text" name="hpCheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;">
+
+        <ol class="reg-progress" aria-label="Registration progress">
+          <li class="is-active" aria-current="step"><span class="dot">1</span><span class="lbl">About you</span></li>
+          <li><span class="dot">2</span><span class="lbl">Academics</span></li>
+          <li><span class="dot">3</span><span class="lbl">Study plan</span></li>
+        </ol>
+
+        <!-- STEP 1 -->
+        <div class="form-step is-active" data-step="1" role="group" aria-labelledby="step1-title">
+          <h2 class="form-step-title" id="step1-title">About you</h2>
+          <p class="form-step-sub">So we know who to call and how to reach you.</p>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="firstName">First Name <span>*</span></label>
+              <input type="text" id="firstName" name="firstName" placeholder="Your first name" autocomplete="given-name" required>
+            </div>
+            <div class="field">
+              <label for="lastName">Last Name <span>*</span></label>
+              <input type="text" id="lastName" name="lastName" placeholder="Your last name" autocomplete="family-name" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Phone / WhatsApp <span>*</span></label>
+              <div class="input-group">
+                <span class="prefix">+977</span>
+                <input type="tel" id="phone" name="phone" placeholder="98XXXXXXXX" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" autocomplete="tel-national" required>
+              </div>
+              <small class="hint">10 digits, without the country code.</small>
+            </div>
+            <div class="field">
+              <label for="email">Email Address <span>*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="city">Current City <span>*</span></label>
+              <input type="text" id="city" name="city" placeholder="e.g., Kathmandu" autocomplete="address-level2" required>
+            </div>
+            <div class="field">
+              <label for="dob">Date of Birth (optional)</label>
+              <input type="date" id="dob" name="dob">
+            </div>
+          </div>
+
+          <div class="field">
+            <label id="contactMethod-label">How should we contact you? <span>*</span></label>
+            <div class="choice-group" role="radiogroup" aria-labelledby="contactMethod-label">
+              <label class="choice"><input type="radio" name="contactMethod" value="WhatsApp" required><span>WhatsApp</span></label>
+              <label class="choice"><input type="radio" name="contactMethod" value="Phone call" required><span>Phone call</span></label>
+              <label class="choice"><input type="radio" name="contactMethod" value="Email" required><span>Email</span></label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label id="bestTime-label">Best time to reach you (optional)</label>
+            <div class="choice-group" role="radiogroup" aria-labelledby="bestTime-label">
+              <label class="choice"><input type="radio" name="bestTime" value="Morning (7–11 AM)"><span>Morning</span></label>
+              <label class="choice"><input type="radio" name="bestTime" value="Midday (11 AM–2 PM)"><span>Midday</span></label>
+              <label class="choice"><input type="radio" name="bestTime" value="Afternoon (2–5 PM)"><span>Afternoon</span></label>
+            </div>
+            <small class="hint">Our office hours are 7:00 AM – 5:00 PM.</small>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="form-step" data-step="2" role="group" aria-labelledby="step2-title">
+          <h2 class="form-step-title" id="step2-title">Your academics</h2>
+          <p class="form-step-sub">This helps us suggest realistic universities and visa options.</p>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="highestEducation">Highest Education Completed <span>*</span></label>
+              <select id="highestEducation" name="highestEducation" required>
+                <option value="">Select education level</option>
+          <option>+2 / NEB / A-Levels</option>
+          <option>Bachelor's Degree</option>
+          <option>Master's Degree</option>
+          <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="completionYear">Year Completed (optional)</label>
+              <input type="text" id="completionYear" name="completionYear" placeholder="e.g., 2024" inputmode="numeric" pattern="(19|20)[0-9]{2}" maxlength="4">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="gpa">GPA / Percentage (optional)</label>
+              <input type="text" id="gpa" name="gpa" placeholder="e.g., 3.2 GPA or 75%">
+            </div>
+            <div class="field">
+              <label for="studyGap">Study Gap (optional)</label>
+              <select id="studyGap" name="studyGap">
+                <option value="">Select</option>
+          <option>No gap</option>
+          <option>1 year</option>
+          <option>2 years</option>
+          <option>3+ years</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="workExperience">Work Experience (optional)</label>
+              <select id="workExperience" name="workExperience">
+                <option value="">Select</option>
+          <option>None</option>
+          <option>Less than 1 year</option>
+          <option>1–2 years</option>
+          <option>3–5 years</option>
+          <option>5+ years</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ieltsStatus">English Test (IELTS / PTE) <span>*</span></label>
+              <select id="ieltsStatus" name="ieltsStatus" required>
+                <option value="">Select status</option>
+          <option>Not taken yet</option>
+          <option>Planning / booked</option>
+          <option>Taken</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field" id="ielts-score-wrap" hidden>
+            <label for="ieltsScore">Your Score</label>
+            <input type="text" id="ieltsScore" name="ieltsScore" placeholder="e.g., IELTS 6.5 or PTE 58">
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="form-step" data-step="3" role="group" aria-labelledby="step3-title">
+          <h2 class="form-step-title" id="step3-title">Your study plan</h2>
+          <p class="form-step-sub">Tell us where you want to go. It's fine if you're not sure yet.</p>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="destination">Preferred Destination <span>*</span></label>
+              <select id="destination" name="destination" required>
+                <option value="">Select a destination</option>
+          <option>United Kingdom</option>
+          <option>United States</option>
+          <option>Australia</option>
+          <option>Canada</option>
+          <option>New Zealand</option>
+          <option>Japan</option>
+          <option>South Korea</option>
+          <option>Europe</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="secondDestination">Second Choice (optional)</label>
+              <select id="secondDestination" name="secondDestination">
+                <option value="">None / not sure</option>
+          <option>United Kingdom</option>
+          <option>United States</option>
+          <option>Australia</option>
+          <option>Canada</option>
+          <option>New Zealand</option>
+          <option>Japan</option>
+          <option>South Korea</option>
+          <option>Europe</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="studyLevel">Intended Study Level <span>*</span></label>
+              <select id="studyLevel" name="studyLevel" required>
+                <option value="">Select study level</option>
+          <option>Undergraduate (Bachelor's)</option>
+          <option>Postgraduate (Master's)</option>
+          <option>Foundation / Pre-university</option>
+          <option>PhD / Research</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="intake">Preferred Intake <span>*</span></label>
+              <select id="intake" name="intake" required>
+                <option value="">Select intake</option>
+          <option>January / February</option>
+          <option>May</option>
+          <option>July / August</option>
+          <option>September / October</option>
+          <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="courseField">Course or Field (optional)</label>
+              <input type="text" id="courseField" name="courseField" placeholder="e.g., IT, Nursing, Business">
+            </div>
+            <div class="field">
+              <label for="budget">Yearly Budget, Tuition + Living (optional)</label>
+              <select id="budget" name="budget">
+                <option value="">Select range</option>
+          <option>Under NPR 10 lakh</option>
+          <option>NPR 10–20 lakh</option>
+          <option>NPR 20–30 lakh</option>
+          <option>Above NPR 30 lakh</option>
+          <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="heardAbout">How did you hear about us? (optional)</label>
+            <select id="heardAbout" name="heardAbout">
+              <option value="">Select</option>
+          <option>Facebook</option>
+          <option>Instagram</option>
+          <option>TikTok</option>
+          <option>Friend or family</option>
+          <option>Google search</option>
+          <option>Seminar / event</option>
+          <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Anything else we should know? (optional)</label>
+            <textarea id="message" name="message" placeholder="Tell us about your goals or questions..."></textarea>
+          </div>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" value="Yes" required>
+            <span>I agree that Hopestone may contact me about my enquiry and keep my details for that purpose. <b style="color:#d9534f">*</b></span>
+          </label>
+        </div>
+
+        <div class="reg-actions">
+          <button class="btn btn-outline" type="button" id="reg-back" hidden>Back</button>
+          <button class="btn btn-primary" type="button" id="reg-next">Next</button>
+          <button class="btn btn-primary" type="submit" id="reg-submit" hidden>Submit Registration</button>
+        </div>
+
+        <p class="form-status" id="reg-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <!-- Thank-you panel (shown after a successful submit) -->
+      <div class="reg-success" id="reg-success" hidden>
+        <div class="reg-check" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+        </div>
+        <h2 class="h-section" style="font-size:clamp(1.6rem,3.4vw,2.4rem);">Thank you<span id="reg-success-name"></span>!</h2>
+        <p>Your registration has been received. Here's what happens next:</p>
+        <ol class="next-steps">
+          <li><strong>We call you within 24 hours</strong> by <span id="reg-success-method">your chosen method</span>.</li>
+          <li><strong>Get your documents ready:</strong> passport, academic transcripts and any English test result.</li>
+          <li><strong>We shortlist options</strong> that match your goals, budget and timeline.</li>
+        </ol>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="index.html">Back to Home</a>
+          <a class="btn btn-outline" href="https://wa.me/9779851359051" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <button class="btn btn-outline" type="button" id="reg-again">Register another student</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h2 style="color: #fff; font-family: var(--serif); margin-bottom: 12px; font-size: 1.6rem;">hopestone International</h2>
+        <p class="footer-tag" style="margin-top:0;">Your Future Starts Here.</p>
+        <p>Turning educational ambitions into international opportunities — with guidance students and families in Nepal can trust.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#destinations">Study Destinations</a></li>
+          <li><a href="index.html#ielts-pte">IELTS & PTE</a></li>
+          <li><a href="index.html#services">Our Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Destinations</h3>
+        <ul>
+          <li><a href="hope-uk.html">United Kingdom</a></li>
+          <li><a href="hope-usa.html">United States</a></li>
+          <li><a href="hope-australia.html">Australia</a></li>
+          <li><a href="hope-canada.html">Canada</a></li>
+          <li><a href="hope-newzealand.html">New Zealand</a></li>
+          <li><a href="hope-japan.html">Japan</a></li>
+          <li><a href="hope-southkorea.html">South Korea</a></li>
+          <li><a href="hope-europe.html">Europe</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Get in Touch</h3>
+        <ul>
+          <li><a href="mailto:hopestoneintl@gmail.com">hopestoneintl@gmail.com</a></li>
+          <li><a href="tel:+9779851359051">+977-9851359051</a></li>
+          <li><a href="register.html">Student Registration</a></li>
+          <li><a href="https://maps.app.goo.gl/Fga5m8ibsgCBEGmD7" target="_blank" rel="noopener">Find Us on Google Maps</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom"><p>© <span id="copyright-year"></span>
+       hopestone International. All rights reserved.</p>
+      <p>Nepal · International Education Consultancy</p>
+    </div>
+  </div>
+</footer>
+<div class="area-preview" id="area-preview" aria-hidden="true"></div>
+<script>
+  document.getElementById("copyright-year").textContent = new Date().getFullYear();
+</script>
+
+<script src="hope.js" defer></script>
+
+</body>
+</html>
