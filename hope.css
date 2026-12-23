@@ -1512,3 +1512,30 @@ body.nav-open{ overflow:hidden; }
   }
 }
 
+/* ---- new REVIEW CARDS ---- */
+.review-card.g-card{align-items:stretch;text-align:left;padding:0;background:transparent;border:0;border-radius:0}
+.review-card.g-card:hover{transform:none;box-shadow:none;border:0}
+.g-bubble{position:relative;display:flex;flex-direction:column;flex:1;background:#F1F3F6;border-radius:18px;padding:22px 22px 18px}
+.g-bubble::after{content:"";position:absolute;left:34px;bottom:-9px;width:18px;height:18px;background:#F1F3F6;border-radius:3px;transform:rotate(45deg)}
+.g-top{display:flex;align-items:center;justify-content:space-between}
+.g-stars{display:flex;align-items:center;gap:8px;color:#FBBC04;font-size:1.3rem;letter-spacing:.06em;line-height:1}
+.g-stars svg{width:18px;height:18px;flex-shrink:0}
+.g-logo{width:26px;height:26px;flex-shrink:0}
+.g-bubble .review-quote{max-width:none;margin:14px 0 6px;font-size:1rem;line-height:1.55;color:var(--ink)}
+.g-bubble .review-quote.is-clamped{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;line-clamp:4;overflow:hidden}
+.review-more{align-self:flex-start;margin-top:auto;padding:4px 0;font-size:.92rem;text-transform:none;letter-spacing:0;font-weight:400;color:#6B7280;border-bottom:1px solid transparent}
+.review-more:hover{color:var(--blue);border-color:currentColor}
+.review-more[hidden]{display:none}
+.g-author{display:flex;align-items:center;gap:14px;margin-top:22px;padding-left:6px}
+.g-avatar{display:grid;place-items:center;flex-shrink:0;width:56px;height:56px;border-radius:50%;background:var(--blue);color:#fff;font:600 1.4rem var(--sans)}
+.g-author b{display:block;font-size:1.02rem;color:var(--ink)}
+.g-author small{color:#6B7280;font-size:.9rem}
+.reviews-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:clamp(28px,4vw,44px)}
+
+.g-bubble .review-quote{white-space:pre-line}
+.g-logo-link{display:block;line-height:0}
+
+/* review avatar: optional photo on top of the letter */
+.g-avatar{position:relative;overflow:hidden}
+.g-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
