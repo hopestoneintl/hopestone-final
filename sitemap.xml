@@ -1,13 +1,43 @@
-
-<?xml version="1.0" encoding="UTF-8"?>
+This XML file does not appear to have any style information associated with it. The document tree is shown below.
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hopestoneinternational.com.np/</loc></url>
-  <url><loc>https://hopestoneinternational.com.np/hope-uk</loc></url>
-  <url><loc>https://hopestoneinternational.com.np/hope-australia</loc></url>
-  <url><loc>https://hopestoneinternational.com.np/hope-canada</loc></url>
-  <url><loc>https://hopestoneinternational.com.np/hope-usa</loc></url>
-  <url><loc>https://hopestoneinternational.com.np/hope-newzealand</loc></url>
-  <url><loc>https://hopestoneinternational.com.np/hope-japan</loc></url>
-  <url><loc>https://hopestoneinternational.com.np/hope-southkorea</loc></url>
-  <url><loc>https://hopestoneinternational.com.np/hope-europe</loc></url>
+<url>
+<loc>https://hopestoneinternational.com.np/</loc>
+<lastmod>2026-12-25</lastmod>
+</url>
+<url>
+<loc>https://hopestoneinternational.com.np/hope-uk.html</loc>
+<lastmod>2026-12-25</lastmod>
+</url>
+<url>
+<loc>https://hopestoneinternational.com.np/hope-usa.html</loc>
+<lastmod>2026-12-25</lastmod>
+</url>
+<url>
+<loc>https://hopestoneinternational.com.np/hope-australia.html</loc>
+<lastmod>2026-12-25</lastmod>
+</url>
+<url>
+<loc>https://hopestoneinternational.com.np/hope-canada.html</loc>
+<lastmod>2026-12-25</lastmod>
+</url>
+<url>
+<loc>https://hopestoneinternational.com.np/hope-newzealand.html</loc>
+<lastmod>2026-12-25</lastmod>
+</url>
+<url>
+<loc>https://hopestoneinternational.com.np/hope-japan.html</loc>
+<lastmod>2026-12-25</lastmod>
+</url>
+<url>
+<loc>https://hopestoneinternational.com.np/hope-southkorea.html</loc>
+<lastmod>2026-12-25</lastmod>
+</url>
+<url>
+<loc>https://hopestoneinternational.com.np/hope-europe.html</loc>
+<lastmod>2026-12-25</lastmod>
+</url>
+<url>
+<loc>https://hopestoneinternational.com.np/register.html</loc>
+<lastmod>2026-12-25</lastmod>
+</url>
 </urlset>
