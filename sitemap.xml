@@ -1,41 +1,13 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://hopestoneinternational.com.np/</loc>
-  </url>
-
-  <url>
-    <loc>https://hopestoneinternational.com.np/hope-uk</loc>
-  </url>
-
-  <url>
-    <loc>https://hopestoneinternational.com.np/hope-australia</loc>
-  </url>
-
-  <url>
-    <loc>https://hopestoneinternational.com.np/hope-canada</loc>
-  </url>
-
-  <url>
-    <loc>https://hopestoneinternational.com.np/hope-usa</loc>
-  </url>
-
-  <url>
-    <loc>https://hopestoneinternational.com.np/hope-newzealand</loc>
-  </url>
-
-  <url>
-    <loc>https://hopestoneinternational.com.np/hope-japan</loc>
-  </url>
-
-  <url>
-    <loc>https://hopestoneinternational.com.np/hope-southkorea</loc>
-  </url>
-
-  <url>
-    <loc>https://hopestoneinternational.com.np/hope-europe</loc>
-  </url>
-
+  <url><loc>https://hopestoneinternational.com.np/</loc></url>
+  <url><loc>https://hopestoneinternational.com.np/hope-uk</loc></url>
+  <url><loc>https://hopestoneinternational.com.np/hope-australia</loc></url>
+  <url><loc>https://hopestoneinternational.com.np/hope-canada</loc></url>
+  <url><loc>https://hopestoneinternational.com.np/hope-usa</loc></url>
+  <url><loc>https://hopestoneinternational.com.np/hope-newzealand</loc></url>
+  <url><loc>https://hopestoneinternational.com.np/hope-japan</loc></url>
+  <url><loc>https://hopestoneinternational.com.np/hope-southkorea</loc></url>
+  <url><loc>https://hopestoneinternational.com.np/hope-europe</loc></url>
 </urlset>
